@@ -1,0 +1,45 @@
+/* Condition Node Specific Styles */
+
+/* TRUE handle - Green */
+.glass-handle-true {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: 2px solid #4ade80;
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+}
+
+.glass-handle-true:hover {
+  background: linear-gradient(135deg, #4ade80, #22c55e);
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.7);
+}
+
+/* FALSE handle - Red */
+.glass-handle-false {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: 2px solid #f87171;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+}
+
+.glass-handle-false:hover {
+  background: linear-gradient(135deg, #f87171, #ef4444);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.7);
+}
+
+/* Result display animation */
+@keyframes resultPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.result-true {
+  animation: resultPulse 0.5s ease-in-out;
+  text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+}
+
+.result-false {
+  animation: resultPulse 0.5s ease-in-out;
+  text-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+}
